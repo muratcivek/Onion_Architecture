@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/OnionArcApp.Application/OnionArcApp.Application.csproj" />
+    <Project Path="Core/OnionArcApp.Domain/OnionArcApp.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/OnionArcApp.Infrastructure/OnionArcApp.Infrastructure.csproj" />
+    <Project Path="Infrastructure/OnionArcApp.Persistence/OnionArcApp.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/OnionAppArc.API/OnionAppArc.API.csproj" />
+  </Folder>
+</Solution>
