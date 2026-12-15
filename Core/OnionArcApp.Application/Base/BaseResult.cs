@@ -42,7 +42,15 @@ namespace OnionArcApp.Application.Base
         }
         public static BaseResult<T> Fail(List<ValidationFailure> failures)
         {
-            return new BaseResult<T> { Errors = failures };
+            return new BaseResult<T>
+            {
+                Errors = (from failure in failures
+                          select new
+                          {
+                              PropertyName = failure.PropertyName,
+                              ErrorMessage = failure.ErrorMessage
+                          })
+            };
         }
 
     }

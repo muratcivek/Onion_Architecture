@@ -11,7 +11,10 @@ namespace OnionArcApp.Application.Features.Categories.Mappings
         {
             CreateMap<Category, GetAllCategoriesQueryResult>();
             CreateMap<CreateCategoryCommand, Category>();
-
+            CreateMap<Category, GetCategoryByIdQueryResult>()
+                           .ForCtorParam(nameof(GetCategoryByIdQueryResult.CategoryName),
+                               opt => opt.MapFrom(src => src.Name));
+            CreateMap<UpdateCategoryCommand, Category>();
         }
     }
 }
