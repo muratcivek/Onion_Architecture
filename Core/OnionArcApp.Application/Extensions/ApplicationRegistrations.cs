@@ -18,6 +18,8 @@ namespace OnionArcApp.Application.Extensions
 
             services.AddFluentValidationAutoValidation().AddValidatorsFromAssemblyContaining<ApplicationAssembly>();
 
+            services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(ApplicationAssembly).Assembly));
+
             services.AddScoped<GetAllCategoriesQueryHandler>();
             services.AddScoped<CreateCategoryCommandHandler>();
             services.AddScoped<GetCategoryByIdQueryHandler>();

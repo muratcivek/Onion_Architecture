@@ -31,8 +31,7 @@ namespace OnionArcApp.Persistence.Context
                     && entityType.BaseType == null)
                 {
                     // 2. Generic tipini belirle
-                    var genericMethod = method!.MakeGenericMethod(typeof(Category));
-
+                    var genericMethod = method!.MakeGenericMethod(entityType.ClrType);
                     // 3. Metodu çalıştır
                     genericMethod.Invoke(null, new object[] { modelBuilder });
                 }
